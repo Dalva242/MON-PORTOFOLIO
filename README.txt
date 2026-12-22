@@ -1,17 +1,35 @@
-PORTFOLIO DE DALVA KIMBATSA
+My Portfolio
 
-OUVRIR LE SITE : double-cliquez sur index.html (le CSS est déjà compilé).
+Welcome to my personal portfolio!
 
-MODIFIER (Node.js 20 ou plus)
-  npm install
-  npm run dev     recompile à chaque modification
-  npm run build   version finale minifiée
-Toute nouvelle classe Tailwind nécessite une recompilation.
+I'm a Computer Science student specializing in Web Development and an aspiring Junior Web Developer passionate about creating modern, responsive, and user-friendly web applications.
 
-OÙ MODIFIER
-  Textes, liens, sections : index.html (chaque section est commentée)
-  Couleurs et polices     : src/input.css, bloc @theme
-  Photo                   : remplacer assets/dalva.webp (image carrée)
-  Capture de projet       : remplacer la "couverture typographique" par une balise <img>
+ About Me
 
-METTRE EN LIGNE : publier index.html, assets/ et dist/ (GitHub Pages, Netlify...).
+Interested in Front-End and Back-End Development.
+
+Constantly learning and improving my technical skills.
+
+Enjoy building projects and exploring new technologies.
+
+ Technologies & Tools
+
+HTML5
+
+CSS3
+
+JavaScript
+
+PHP
+
+MySQL
+
+Tailwind CSS
+
+Git & GitHub
+
+My Goal
+
+To grow as a web developer, build meaningful digital solutions, and turn ideas into reality.
+
+Thanks for visiting my portfolio! 
