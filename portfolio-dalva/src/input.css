@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+/* ===== Polices locales ===== */
+@font-face { font-family: Montserrat; font-weight: 100 900; font-display: swap; src: url("../assets/montserrat.woff2") format("woff2"); }
+@font-face { font-family: Inter; font-weight: 100 900; font-display: swap; src: url("../assets/inter.woff2") format("woff2"); }
+
+/* ===== Palette et typographie (à modifier ici) ===== */
+@theme {
+  --color-noir: #171719;
+  --color-charbon: #343035;
+  --color-rose: #E92778;
+  --color-ivoire: #F5F1EF;
+  --color-grege: #B9B1AD;
+  --font-titre: Montserrat, system-ui, sans-serif;
+  --font-sans: Inter, system-ui, sans-serif;
+}
+
+/* ===== Base ===== */
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  h1, h2, h3 { font-family: var(--font-titre); text-wrap: balance; }
+  a:focus-visible { outline: 2px solid var(--color-rose); outline-offset: 3px; }
+}
+
+/* ===== Base des boutons ===== */
+@utility btn-base { @apply inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-bold transition hover:-translate-y-0.5; }
+
+/* ===== Composants réutilisés ===== */
+@layer components {
+  .conteneur { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .section { @apply py-16 lg:py-24; }
+  .titre { @apply text-3xl font-bold sm:text-4xl; }
+  .carte { @apply rounded-xl border border-ivoire/10 bg-charbon/60 p-6 transition hover:border-rose/60; }
+  .btn-rose { @apply btn-base bg-rose text-noir hover:shadow-lg hover:shadow-rose/30; }
+  .btn-contour { @apply btn-base border border-ivoire/30 hover:border-rose hover:text-rose; }
+  /* Arrière-plan de la section d'accueil et de la photo de profil */
+  .fond-accueil {
+    position: relative; isolation: isolate; overflow: hidden;
+    background:
+      radial-gradient(circle at 100% 100%, #b5105f 0 7rem, transparent calc(7rem + 1px)),
+      radial-gradient(circle at 105% 20%, transparent 0 24rem, rgb(255 255 255 / 0.03) calc(24rem + 1px) 31rem, transparent calc(31rem + 1px)),
+      #120e11;
+  }
+  .portrait { position: relative; isolation: isolate; width: 64%; max-width: 22rem; margin: 1.5rem auto; }
+  .portrait-formes { position: absolute; z-index: -1; left: -40%; top: -5%; width: 180%; height: 120%; max-width: none; }
+  .portrait-photo { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 1rem; border: 1px solid rgb(255 110 170 / 0.8); box-shadow: 0 20px 45px rgb(0 0 0 / 0.45); }
+  .puce { @apply rounded-md bg-noir/70 px-2.5 py-1 text-xs text-grege; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}

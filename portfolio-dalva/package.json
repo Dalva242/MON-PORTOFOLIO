@@ -1,0 +1,9 @@
+{
+  "name": "portfolio-dalva",
+  "private": true,
+  "scripts": {
+    "dev": "tailwindcss -i src/input.css -o dist/output.css --watch",
+    "build": "tailwindcss -i src/input.css -o dist/output.css --minify"
+  },
+  "devDependencies": { "tailwindcss": "^4.1.0", "@tailwindcss/cli": "^4.1.0" }
+}

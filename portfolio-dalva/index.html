@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dalva Kimbatsa – Développeuse Web Junior</title>
+    <meta
+      name="description"
+      content="Portfolio de Dalva Kimbatsa, développeuse web junior à Brazzaville."
+    />
+    <link rel="stylesheet" href="dist/output.css" />
+  </head>
+  <body class="bg-noir font-sans leading-relaxed text-ivoire antialiased">
+    <!-- ========== HEADER (menu mobile en CSS avec :target) ========== -->
+    <header
+      class="sticky top-0 z-50 border-b border-ivoire/10 bg-noir/95 backdrop-blur"
+    >
+      <div class="conteneur flex h-18 items-center justify-between">
+        <a href="#accueil" class="font-titre text-2xl font-extrabold"
+          >Dalva<span class="text-rose">.</span></a
+        >
+        <nav
+          aria-label="Navigation principale"
+          class="hidden gap-6 text-sm lg:flex"
+        >
+          <a href="#accueil" class="text-grege transition hover:text-rose"
+            >Accueil</a
+          >
+          <a href="#a-propos" class="text-grege transition hover:text-rose"
+            >À propos</a
+          >
+          <a href="#competences" class="text-grege transition hover:text-rose"
+            >Compétences</a
+          >
+          <a href="#projets" class="text-grege transition hover:text-rose"
+            >Projets</a
+          >
+          <a href="#parcours" class="text-grege transition hover:text-rose"
+            >Parcours</a
+          >
+          <a href="#contact" class="text-grege transition hover:text-rose"
+            >Contact</a
+          >
+        </nav>
+        <a href="#contact" class="btn-rose !hidden !py-2.5 lg:!inline-flex"
+          >Me contacter</a
+        >
+
+        <a
+          href="#menu"
+          class="flex h-11 w-11 items-center justify-center rounded-lg border border-ivoire/20 text-2xl lg:hidden"
+          aria-label="Ouvrir le menu"
+          >☰</a
+        >
+        <div
+          id="menu"
+          class="absolute inset-x-0 top-0 hidden max-h-dvh flex-col gap-1 overflow-y-auto border-b border-rose/40 bg-noir px-5 pt-3 pb-6 target:flex lg:!hidden"
+        >
+          <a
+            href="#ferme"
+            class="self-end p-2 text-2xl"
+            aria-label="Fermer le menu"
+            >✕</a
+          >
+          <a
+            href="#accueil"
+            class="rounded-lg px-3 py-2.5 hover:bg-charbon hover:text-rose"
+            >Accueil</a
+          >
+          <a
+            href="#a-propos"
+            class="rounded-lg px-3 py-2.5 hover:bg-charbon hover:text-rose"
+            >À propos</a
+          >
+          <a
+            href="#competences"
+            class="rounded-lg px-3 py-2.5 hover:bg-charbon hover:text-rose"
+            >Compétences</a
+          >
+          <a
+            href="#projets"
+            class="rounded-lg px-3 py-2.5 hover:bg-charbon hover:text-rose"
+            >Projets</a
+          >
+          <a
+            href="#parcours"
+            class="rounded-lg px-3 py-2.5 hover:bg-charbon hover:text-rose"
+            >Parcours</a
+          >
+          <a
+            href="#contact"
+            class="rounded-lg px-3 py-2.5 hover:bg-charbon hover:text-rose"
+            >Contact</a
+          >
+          <a href="#contact" class="btn-rose mt-3">Me contacter</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ========== ACCUEIL ========== -->
+      <section id="accueil" class="section fond-accueil">
+        <div
+          class="conteneur grid items-center gap-12 lg:grid-cols-[1.2fr_1fr]"
+        >
+          <div>
+            <p class="text-xs font-semibold tracking-[0.2em] text-grege">
+              PORTFOLIO • DÉVELOPPEMENT WEB
+            </p>
+            <h1
+              class="mt-4 text-4xl leading-tight font-extrabold sm:text-5xl xl:text-6xl"
+            >
+              Bonjour, moi c’est
+              <span class="text-rose">Franck Dalva Kimbatsa.</span>
+            </h1>
+            <p class="mt-4 font-titre text-xl font-semibold sm:text-2xl">
+              Développeuse Web Junior
+            </p>
+            <p class="mt-4 max-w-xl text-grege">
+              Je conçois des interfaces web modernes, responsives et intuitives.
+              J’aime transformer des idées et des maquettes en expériences
+              numériques utiles et accessibles.
+            </p>
+            <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+              <a href="#projets" class="btn-rose">Découvrir mes projets</a>
+              <a href="#contact" class="btn-contour">Discutons ensemble</a>
+            </div>
+            <a
+              href="https://github.com/dalva242"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-6 inline-flex items-center gap-2 text-sm text-grege hover:text-rose"
+              ><img
+                src="assets/icons/github.svg"
+                alt=""
+                class="h-5 w-5 invert"
+              />github.com/dalva242</a
+            >
+          </div>
+          <!-- Photo + formes décoratives (styles : .portrait dans src/input.css) -->
+          <div class="portrait">
+            <svg
+              class="portrait-formes"
+              viewBox="-40 -5 180 120"
+              preserveAspectRatio="none"
+              aria-hidden="true"
+            >
+              <defs>
+                <linearGradient id="magenta" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#a80858" />
+                  <stop offset="1" stop-color="#4a0a2c" />
+                </linearGradient>
+              </defs>
+              <!-- cadre fin en haut à gauche -->
+              <rect
+                x="-18"
+                y="14"
+                width="70"
+                height="60"
+                rx="5"
+                fill="none"
+                stroke="#e92778"
+                stroke-opacity=".35"
+                stroke-width="1"
+                vector-effect="non-scaling-stroke"
+              />
+              <!-- bloc incliné à droite -->
+              <path
+                d="M60 14 H119 Q126 14 124.500 21 L106 99 Q104 106 97 106 H60 Z"
+                fill="url(#magenta)"
+                opacity=".85"
+              />
+              <!-- bloc incliné en bas à gauche -->
+              <path
+                d="M-16 57.500 H70 V106 H-30 Q-36 106 -34.500 99 L-24 64 Q-22 57.500 -16 57.500 Z"
+                fill="url(#magenta)"
+              />
+            </svg>
+            <img
+              src="assets/img/dalva.webp"
+              width="900"
+              height="900"
+              alt="Portrait de Dalva Kimbatsa"
+              class="portrait-photo"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== PROJETS ========== -->
+      <section id="projets" class="section border-t border-ivoire/10">
+        <div class="conteneur">
+          <h2 class="titre">Mes projets</h2>
+          <div class="mt-10 grid gap-6 md:grid-cols-2">
+            <article class="carte flex flex-col overflow-hidden !p-0">
+              <!-- Couverture typographique : remplaçable par une vraie capture -->
+              <div
+                class="flex min-h-44 flex-col justify-end border-b border-ivoire/10 bg-linear-to-br from-charbon to-noir p-6"
+              >
+                <img src="assets/img/ia.png" alt="image dasboard lucy_ia" />
+                <p class="font-titre text-4xl font-extrabold">
+                  Lucie AI<span class="text-rose">.</span>
+                </p>
+                <p class="mt-1 text-sm text-grege">Assistant intelligent</p>
+              </div>
+              <div class="flex flex-1 flex-col gap-4 p-6">
+                <h3 class="text-lg font-bold">
+                  Lucie AI – Assistant intelligent
+                </h3>
+                <p class="text-grege">
+                  Concept d’assistant conversationnel destiné aux entreprises
+                  pour faciliter les échanges clients et la prise de
+                  rendez-vous.
+                </p>
+                <ul class="flex flex-wrap gap-2">
+                  <li class="puce">HTML</li>
+                  <li class="puce">Tailwind CSS</li>
+                  <li class="puce">JavaScript</li>
+                  <li class="puce">Botpress</li>
+                  <li class="puce">Make</li>
+                </ul>
+                <p class="mt-auto text-sm font-semibold text-rose">
+                  Projet réalisé en équipe
+                </p>
+              </div>
+            </article>
+            <article class="carte flex flex-col overflow-hidden !p-0">
+              <!-- Couverture typographique : remplaçable par une vraie capture -->
+              <div
+                class="flex min-h-44 flex-col justify-end border-b border-ivoire/10 bg-linear-to-br from-charbon to-noir p-6"
+              >
+                <img src="assets/img/nova.png" alt="image de nova shop" />
+                <p class="font-titre text-4xl font-extrabold">
+                  NOVA <span class="text-rose">.</span>
+                </p>
+                <p class="mt-1 text-sm text-grege">Vente d'article</p>
+              </div>
+              <div class="flex flex-1 flex-col gap-4 p-6">
+                <h3 class="text-lg font-bold">NOVA – Site e-commerce</h3>
+                <p class="text-grege">
+                  Site vitrine responsive présentant des articles de mode
+                  élégant à Brazzaville et Pointe-Noire et facilitant la
+                  presentation de ces marchandises.
+                </p>
+                <ul class="flex flex-wrap gap-2">
+                  <li class="puce">HTML</li>
+                  <li class="puce">Tailwind CSS</li>
+                </ul>
+                <p class="mt-auto text-sm font-semibold text-rose">
+                  Site vitrine
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== COMPÉTENCES ========== -->
+      <section id="competences" class="section border-t border-ivoire/10">
+        <div class="conteneur">
+          <h2 class="titre">Compétences techniques</h2>
+          <ul
+            class="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4 lg:grid-cols-8"
+          >
+            <li class="carte flex flex-col items-center gap-3 !p-5">
+              <img
+                src="assets/icons/html5.svg"
+                alt=""
+                width="44"
+                height="44"
+                class="h-11 w-11"
+              /><span class="text-sm font-semibold">HTML5</span>
+            </li>
+            <li class="carte flex flex-col items-center gap-3 !p-5">
+              <img
+                src="assets/icons/css3.svg"
+                alt=""
+                width="44"
+                height="44"
+                class="h-11 w-11"
+              /><span class="text-sm font-semibold">CSS</span>
+            </li>
+            <li class="carte flex flex-col items-center gap-3 !p-5">
+              <img
+                src="assets/icons/tailwindcss.svg"
+                alt=""
+                width="44"
+                height="44"
+                class="h-11 w-11"
+              /><span class="text-sm font-semibold">Tailwind CSS</span>
+            </li>
+            <li class="carte flex flex-col items-center gap-3 !p-5">
+              <img
+                src="assets/icons/javascript.svg"
+                alt=""
+                width="44"
+                height="44"
+                class="h-11 w-11"
+              /><span class="text-sm font-semibold">JavaScript</span>
+            </li>
+            <li class="carte flex flex-col items-center gap-3 !p-5">
+              <img
+                src="assets/icons/php.svg"
+                alt=""
+                width="44"
+                height="44"
+                class="h-11 w-11"
+              /><span class="text-sm font-semibold">PHP</span>
+            </li>
+            <li class="carte flex flex-col items-center gap-3 !p-5">
+              <img
+                src="assets/icons/mysql.svg"
+                alt=""
+                width="44"
+                height="44"
+                class="h-11 w-11 brightness-0 invert"
+              /><span class="text-sm font-semibold">MySQL</span>
+            </li>
+            <li class="carte flex flex-col items-center gap-3 !p-5">
+              <img
+                src="assets/icons/git.svg"
+                alt=""
+                width="44"
+                height="44"
+                class="h-11 w-11"
+              /><span class="text-sm font-semibold">Git</span>
+            </li>
+            <li class="carte flex flex-col items-center gap-3 !p-5">
+              <img
+                src="assets/icons/github.svg"
+                alt=""
+                width="44"
+                height="44"
+                class="h-11 w-11 invert"
+              /><span class="text-sm font-semibold">GitHub</span>
+            </li>
+          </ul>
+          <h3 class="mt-12 text-xl font-bold">Compétences professionnelles</h3>
+          <ul class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            <li class="carte !py-4">Travail en équipe</li>
+            <li class="carte !py-4">Apprentissage rapide</li>
+            <li class="carte !py-4">Résolution de problèmes</li>
+            <li class="carte !py-4">Adaptabilité</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ========== À PROPOS ========== -->
+      <section
+        id="a-propos"
+        class="section border-y border-ivoire/10 bg-charbon/30"
+      >
+        <div class="conteneur grid gap-8 lg:grid-cols-[1fr_2fr]">
+          <div>
+            <h2 class="titre">À propos</h2>
+            <p class="mt-4 text-grege">📍 Brazzaville, Congo</p>
+          </div>
+          <div class="max-w-2xl space-y-4 text-lg">
+            <p>
+              Étudiante en troisième année de Génie informatique et développeuse
+              web junior, je maîtrise les bases du développement front-end et
+              back-end acquises à travers différents projets.
+            </p>
+            <p class="text-grege">
+              Curieuse, adaptable et orientée résultats, je souhaite intégrer un
+              environnement professionnel stimulant pour continuer à progresser
+              et contribuer à des réalisations concrètes.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== PARCOURS ========== -->
+      <section id="parcours" class="section">
+        <div class="conteneur">
+          <h2 class="titre">Mon parcours</h2>
+          <div class="mt-10 grid gap-6 md:grid-cols-2">
+            <div class="carte">
+              <h3 class="mb-6 text-xl font-bold">Formation</h3>
+              <ol class="space-y-7 border-l border-ivoire/20">
+                <li
+                  class="relative pl-6 before:absolute before:top-1.5 before:-left-[5px] before:h-2.5 before:w-2.5 before:rounded-full before:bg-rose"
+                >
+                  <p class="text-sm font-semibold text-rose">2024 – En cours</p>
+                  <h4 class="font-titre font-bold">
+                    Licence 3 – Génie informatique
+                  </h4>
+                  <p class="text-sm">ENIA 2.0, Brazzaville</p>
+                </li>
+                <li
+                  class="relative pl-6 before:absolute before:top-1.5 before:-left-[5px] before:h-2.5 before:w-2.5 before:rounded-full before:bg-rose"
+                >
+                  <p class="text-sm font-semibold text-rose">2026</p>
+                  <h4 class="font-titre font-bold">
+                    Certificat en développement web
+                  </h4>
+                  <p class="text-sm">D-CLIC, Brazzaville</p>
+                </li>
+                <li
+                  class="relative pl-6 before:absolute before:top-1.5 before:-left-[5px] before:h-2.5 before:w-2.5 before:rounded-full before:bg-rose"
+                >
+                  <p class="text-sm font-semibold text-rose">2019 – 2020</p>
+                  <h4 class="font-titre font-bold">Baccalauréat BG</h4>
+                  <p class="text-sm">Amour Deï, Pointe-Noire</p>
+                </li>
+              </ol>
+            </div>
+            <div class="carte">
+              <h3 class="mb-6 text-xl font-bold">Expériences</h3>
+              <ol class="space-y-7 border-l border-ivoire/20">
+                <li
+                  class="relative pl-6 before:absolute before:top-1.5 before:-left-[5px] before:h-2.5 before:w-2.5 before:rounded-full before:bg-rose"
+                >
+                  <p class="text-sm font-semibold text-rose">2025</p>
+                  <h4 class="font-titre font-bold">Chargée de recrutement</h4>
+                  <p class="text-sm">DL-Clean, Pointe-Noire</p>
+                  <p class="mt-2 text-sm text-grege">
+                    Évaluation et sélection des candidates.
+                  </p>
+                </li>
+                <li
+                  class="relative pl-6 before:absolute before:top-1.5 before:-left-[5px] before:h-2.5 before:w-2.5 before:rounded-full before:bg-rose"
+                >
+                  <p class="text-sm font-semibold text-rose">2021 – 2023</p>
+                  <h4 class="font-titre font-bold">Responsable de rayon</h4>
+                  <p class="text-sm">LouLou Gel, Moanda, Gabon</p>
+                  <p class="mt-2 text-sm text-grege">
+                    Gestion des stocks, réception des marchandises et formation
+                    des nouveaux membres de l’équipe.
+                  </p>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== CONTACT ========== -->
+      <section
+        id="contact"
+        class="section border-t border-ivoire/10 bg-[radial-gradient(circle_at_50%_0%,rgb(233_39_120/0.16),transparent_55%)]"
+      >
+        <div class="conteneur text-center">
+          <h2 class="titre">Travaillons ensemble</h2>
+          <p class="mx-auto mt-3 max-w-xl text-grege">
+            Une opportunité ou un projet ? Écrivez-moi ou appelez-moi.
+          </p>
+          <a
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=dalvakimbatsa03@gmail.com"
+            target="_blank"
+            class="btn-rose mt-7"
+            >M’envoyer un e-mail</a
+          >
+          <dl class="mt-12 grid gap-4 text-left sm:grid-cols-2 lg:grid-cols-4">
+            <div class="carte !p-5">
+              <dt class="text-sm text-rose">Téléphone</dt>
+              <dd class="mt-1 text-sm">
+                <a href="tel:+242064580601" class="hover:underline"
+                  >+242 06 458 06 01</a
+                >
+              </dd>
+            </div>
+            <div class="carte !p-5">
+              <dt class="text-sm text-rose">E-mail</dt>
+              <dd class="mt-1 text-sm break-all">
+                <a
+                  href="https://mail.google.com/mail/?view=cm&fs=1&to=dalvakimbatsa03@gmail.com"
+                  class="hover:underline"
+                  target="_blank"
+                  >dalvakimbatsa03@gmail.com</a
+                >
+              </dd>
+            </div>
+            <div class="carte !p-5">
+              <dt class="text-sm text-rose">GitHub</dt>
+              <dd class="mt-1 text-sm">
+                <a
+                  href="https://github.com/dalva242"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="hover:underline"
+                  >github.com/dalva242</a
+                >
+              </dd>
+            </div>
+            <div class="carte !p-5">
+              <dt class="text-sm text-rose">Localisation</dt>
+              <dd class="mt-1 text-sm">Brazzaville, Congo</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="border-t border-ivoire/10 py-10">
+      <div
+        class="conteneur flex flex-col items-center gap-5 text-center text-sm text-grege"
+      >
+        <a href="#accueil" class="font-titre text-2xl font-extrabold"
+          >Dalva<span class="text-rose">.</span></a
+        >
+        <p>Dalva Kimbatsa, développeuse web junior</p>
+        <nav
+          aria-label="Pied de page"
+          class="flex flex-wrap justify-center gap-x-6 gap-y-2"
+        >
+          <a href="#accueil" class="hover:text-rose">Accueil</a>
+          <a href="#a-propos" class="hover:text-rose">À propos</a>
+          <a href="#competences" class="hover:text-rose">Compétences</a>
+          <a href="#projets" class="hover:text-rose">Projets</a>
+          <a href="#parcours" class="hover:text-rose">Parcours</a>
+          <a href="#contact" class="hover:text-rose">Contact</a>
+          <a
+            href="https://github.com/dalva242"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hover:text-rose"
+            >GitHub</a
+          >
+        </nav>
+        <p>© 2026 Dalva Kimbatsa. Tous droits réservés.</p>
+      </div>
+    </footer>
+  </body>
+</html>
